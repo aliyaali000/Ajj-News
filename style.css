@@ -1,0 +1,322 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+body{
+    background: linear-gradient(45deg, #27E7F5, #FA8072, #CD5C5C, #FFFFFF, #4b0082,#C0C0C0 );
+    background-size: 400% 400%; 
+    animation: rainbow 30s ease infinite;
+}
+@keyframes rainbow{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+#line{
+    padding-top: 2rem;
+    font-size: 30px;
+    padding-bottom: 2rem;
+}
+#eham-khabar{
+    height: 20px;
+    width: 7%;
+    /* margin-right: 2%; */
+    text-align: center;
+    padding: 1rem;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+  margin-top: 5%;
+  border-radius: 10px;
+  font-size: 20px;
+
+}
+.right-side{
+    margin-top: 10%;
+    margin-right: 1%;
+    direction: rtl;
+}
+.dunya img{
+   height: 80px;
+   width: 12%;
+}
+.dunya p{
+    padding-right: 0.5rem;
+}
+.dunya{
+    display: flex;
+}
+.shabaz-sharif img{
+     height: 80px;
+   width: 12%;
+}
+.shabaz-sharif{
+  display: flex;
+}
+.shabaz-sharif p{
+    padding-right: 0.5rem;
+}
+.dehshat-gard img{
+    height: 80px;
+   width: 12%;
+}
+.dehshat-gard{
+    display: flex;
+}
+.dehshat-gard p{
+    padding-right: 0.5rem;
+}
+.tranp img{
+      height: 80px;
+   width: 12%;
+}
+.tranp{
+    display: flex;
+}
+.tranp p{
+    padding-right: 0.5rem;
+}
+.air-line img{
+       height: 80px;
+   width: 12%;
+}
+.air-line{
+    display: flex;
+}
+.air-line p{
+    padding-right: 0.5rem;
+}
+.bharat img{
+      height: 80px;
+   width: 12%;
+}
+.bharat{
+    display: flex;
+}
+.bharat p{
+    padding-right: 0.5rem;
+}
+.center{
+    margin-top: -87%;
+}
+#ajj-khaas{
+    height: 20px;
+    width: 7%;
+    margin-left: 25%;
+    text-align: center;
+    padding: 1rem;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+  margin-top: 3%;
+    border-radius: 5px;
+  font-size: 20px;
+}
+.khawaja-asif p{
+    font-size: 24px;
+    height: 60px;
+    width: fit-content;
+    background-color: rgb(20, 16, 16);
+    font-weight: bold;
+    color: white;
+}
+.amir-khan img{
+    height: 150px;
+    width: 94%;
+}
+
+.bemari img{
+ height: 150px;
+    width: 94%;
+}
+
+.first-line{
+    margin-top: 5%;
+    display: flex;
+}
+.sakhar img{ 
+height: 150px;
+    width: 94%;
+}
+.cricket img{
+    height: 150px;
+    width: 94%;
+}
+.second-line{
+     margin-top: 2%;
+    display: flex;
+}
+.hania img{
+      height: 150px;
+    width: 95%;
+}
+.G-P-T img{
+      height: 150px;
+    width: 95%;
+}
+.third-line{
+    margin-top: 2%;
+    display: flex;
+}
+.box-img  {
+    height: 640px;
+    width: fit-content;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+.left-side{
+    margin-top: -87.5%;
+     height: 700px;
+     width: 25%;
+     border: 1px solid  black;
+    border-radius: 10px;
+    margin-right: 73%;
+}
+.eham-khabar-points {
+    font-size: 17px;
+}
+.eham-khabar-points h2{
+ height: 30px;
+  background-color: black;
+  color: white;
+  padding: 1rem 1rem;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+}
+@media (max-width: 768px) {
+   #eham-khabar{
+    width: fit-content;
+   }  
+   .dunya img{
+       width: fit-content;
+   }
+   .shabaz-sharif img{
+    width: fit-content;
+   }
+     .dehshat-gard img{
+        width: fit-content;
+     }
+     .tranp img{
+           width: fit-content;
+     }
+     .air-line img{
+        width: fit-content;
+     }
+     .bharat img{
+              width: fit-content;
+     }
+     .khawaja-asif p{
+        margin-top: 10%;
+        width: fit-content;
+        height: auto;
+        margin-top: auto;
+     }
+     .center{
+         margin-top: 10%;
+         margin-left: 1%;
+     }
+      #ajj-khaas{
+        width: fit-content;
+        height: 10px;
+        margin-left: 65%;
+      }
+      .box-img{
+        width: auto;
+        height: auto;
+      }
+      .left-side{
+        height: auto;
+        margin-right: 0.5%;
+         width: 100%;
+         margin: auto;
+        margin-top: 2%;
+      }
+      .eham-khabar-points h2{
+        border-top-left-radius: 10px;
+      }
+} 
+@media (min-width: 1024px) and (max-width:1050px){
+   #eham-khabar{
+    width: fit-content;
+   } 
+   h3{
+    font-size: 15px;
+   } 
+   .dunya img{
+       height: 80px;
+   width: 12%;
+   }
+   .dunya p{
+    font-size: 11px;
+   }
+
+   .shabaz-sharif img{
+    height: 80px;
+   width: 12%;
+   }
+   .shabaz-sharif p{
+    font-size: 11px;
+   }
+     .dehshat-gard img{
+       height: 80px;
+   width: 12%;
+     }
+     .dehshat-gard p{
+        font-size: 11px;
+     }
+     .tranp img{
+         height: 80px;
+   width: 12%;
+     }
+     .tranp p{
+        font-size: 11px;
+     }
+     .air-line img{
+          height: 80px;
+   width: 12%;
+     }
+     .air-line p{
+        font-size: 11px;
+     }
+     .bharat img{
+              height: 80px;
+   width: 12%;
+     }
+     .bharat p{
+        font-size: 11px;
+     }
+     .khawaja-asif p{
+        margin-top: 10%;
+        width: fit-content;
+        height: auto;
+        margin-top: auto;
+     }
+     .center{
+         margin-top: -101%;
+         margin-left: 1%;
+     }
+      #ajj-khaas{
+        width: fit-content;
+        height: 10px;
+       
+      }
+      .box-img{
+        width: fit-content;
+       
+        height: auto;
+      }
+      .left-side{
+        height: auto;
+        margin-right: 75%;
+         width: fit-content;
+         margin-top: -103.5%;
+    
+        
+      }
+} 
